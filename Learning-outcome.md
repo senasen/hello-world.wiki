@@ -1,0 +1,1 @@
+The learning outcome I gained from managing software defect process is that 
