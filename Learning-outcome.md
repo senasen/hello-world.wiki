@@ -4,3 +4,5 @@ The learning outcome I gained from managing software defect process is that the 
 
 Getting to know the causes of the defects, the implications of not addressing defects, the cost of implement process of improvement and know the expected impact on software quality. 
  
+
+Reference : https://www.isixsigma.com/industries/software-it/software-defect-prevention-nutshell/
