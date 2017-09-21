@@ -1,7 +1,7 @@
 # Managing software defect process
 
 
-Organizations face many problems that impede rapid development of software systems critical to their operations and growth. The challenge in any software product development lies in minimizing the number of defects. Occurrence of defects is the greatest contributor to significant increases in product costs due to correction and rework time. Most defects are caused by process failures rather than human failures. Identifying and correcting process defects will prevent many product defects from recurring.
+[1]Organizations face many problems that impede rapid development of software systems critical to their operations and growth. The challenge in any software product development lies in minimizing the number of defects. Occurrence of defects is the greatest contributor to significant increases in product costs due to correction and rework time. Most defects are caused by process failures rather than human failures. Identifying and correcting process defects will prevent many product defects from recurring.
 
 ## Defect prevention 
 Defect Prevention (DP) is a strategy applied to the software development life cycle that identifies root causes of defects and prevents them from recurring. It is the essence of Total Quality Management (TQM). DP, identified by the Software Engineering Institute as a level 5 Key Process Area (KPA) in the Capability Maturity Model (CMM), involves analyzing defects encountered in the past and specifying checkpoints and actions to prevent the occurrence of similar defects in the future. In general, DP activities are a mechanism for propagating the knowledge of lessons learned between projects.__
@@ -17,5 +17,5 @@ Defect Prevention (DP) is a strategy applied to the software development life cy
 * Improved Kickoff meeting templates and guidelines for all phases of the development process
 * A testing strategy
 
-reference : https://www.isixsigma.com/industries/software-it/software-defect-prevention-nutshell/
+reference [1] : https://www.isixsigma.com/industries/software-it/software-defect-prevention-nutshell/
 
