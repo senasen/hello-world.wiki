@@ -10,3 +10,12 @@ Defect Prevention (DP) is a strategy applied to the software development life cy
 ###__ Futures of defect 
 
 
+Periodic reviews are conducted by each of the teams assigned to coordinate DP activities. During the reviews, action items are identified and priorities set based on a causal analysis that determines:
+
+* The causes of defects,
+* The implications of not addressing the defects,
+* The cost to implement process improvements to prevent the defects, and
+* The expected impact on software quality.
+* A pareto analysis is helpful in setting priorities and provides direction for assignment of action items or reassignment to other teams, making changes to activities and documenting rationale for decisions.
+
+reference :https://www.isixsigma.com/industries/software-it/software-defect-prevention-nutshell/  
